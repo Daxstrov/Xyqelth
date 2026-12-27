@@ -1,0 +1,17 @@
+REPUBLIC OF XYQELTH — ENV RESTORE CARD (UPDATED: 24 Dec)
+========================================================
+STATUS: APP CLOUD PAR CHAL RAHI HAI ✅
+
+.env.local (app root — download/republic-of-xyqelth/.env.local):
+
+NEXT_PUBLIC_SUPABASE_URL=https://unmgxzzzvcjtwokexaff.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_DgzYeWccVOeEod2pp4Fm6w_JyIxQMia
+
+Ye publishable key VALID hai (24 Dec ko live verified — citizens REST 200).
+
+Agar sandbox recycle ho jaye (Z spinner dikhe / node_modules gayab):
+  1. cd download/republic-of-xyqelth && npm install
+  2. .env.local upar wali values se banao (agar gaya ho)
+  3. pkill -f "next dev"; npx next dev -p 3000
+
+Local demo DB (localstack) hata diya gaya hai — cloud hi source of truth hai.
